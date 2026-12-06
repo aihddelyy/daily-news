@@ -1,8 +1,8 @@
 {
   "date": {
-    "date": "2026-12-05",
-    "display": "2026年12月5日星期六",
-    "timestamp": "2026-12-05T02:44:35.807Z"
+    "date": "2026-12-06",
+    "display": "2026年12月6日星期日",
+    "timestamp": "2026-12-06T02:01:00.143Z"
   },
   "categories": [
     {
@@ -11,61 +11,61 @@
       "icon": "🧠",
       "items": [
         {
-          "title": "全球AI行业需创造6万亿美元收入，数据中心投资才合理：Bain | Artificial Intelligence News - Business Standard",
-          "summary": "现有消费者和企业AI服务最多可创造其中1.8万亿美元的收入，这意味着还需要开发4.2万亿美元的新收入。该咨询公司周二表示，其……",
-          "content": "",
-          "source": "Business-standard",
-          "url": "https://www.business-standard.com/technology/artificial-intelligence/global-ai-industry-needs-to-earn-6-trillion-to-justify-data-centres-bain-126092900158_1.html",
-          "time": "今日",
-          "tag": "资讯",
-          "image": "https://picsum.photos/seed/brain0/400/250"
-        },
-        {
-          "title": "人工智能如何重塑商业 - businessnewsdaily.com",
-          "summary": "银行和金融机构利用 AI 进行欺诈检测，其中 JPMorgan Chase 的 COiN 平台可在数秒内审查商业贷款协议，而此前律师需要耗费 36 万小时……",
+          "title": "人工智能如何改变商业 - businessnewsdaily.com",
+          "summary": "银行和金融机构利用人工智能进行欺诈检测，JPMorgan Chase 的 COiN 平台可在数秒内审查商业贷款协议，而此前需要耗费36万小时……",
           "content": "",
           "source": "Businessnewsdaily",
           "url": "https://www.businessnewsdaily.com/9402-artificial-intelligence-business-trends.html",
           "time": "今日",
           "tag": "资讯",
-          "image": "https://picsum.photos/seed/brain1/400/250"
+          "image": "https://picsum.photos/seed/brain0/400/250"
         },
         {
-          "title": "人工智能市场的崛起：规模达 1.3391 万亿美元，由科技巨头主导——IBM、Microsoft、Google、NVIDIA | MarketsandMarkets™",
-          "summary": "芝加哥，2024年6月20日（GLOBE NEWSWIRE）——据预测，全球人工智能（AI）市场规模将在预测期内以35.7%的复合年增长率（CAGR）增长，从2024年的2146亿美元增至……",
+          "title": "人工智能市场的崛起：规模达1.3391万亿美元、由科技巨头主导的行业——IBM、Microsoft、Google、NVIDIA | MarketsandMarkets™",
+          "summary": "芝加哥，2024年6月20日（GLOBE NEWSWIRE）——预计全球人工智能（AI）市场规模将在预测期内以35.7%的复合年增长率（CAGR）增长，从2024年的2146亿美元增至……",
           "content": "",
           "source": "Finance",
           "url": "https://finance.yahoo.com/news/rise-artificial-intelligence-market-1-140000975.html",
           "time": "今日",
           "tag": "微软",
+          "image": "https://picsum.photos/seed/brain1/400/250"
+        },
+        {
+          "title": "BBe凭人工智能相关新闻跻身前十",
+          "summary": "- 模型发布与基准测试 — 全新 LLM、图像模型、语音 AI 和多模态系统\n- 研究突破 — 来自 DeepMind、OpenAI、Anthropic、学术机构等机构的论文\n- Indus...",
+          "content": "",
+          "source": "Digitalbrightfuture",
+          "url": "https://digitalbrightfuture.com/news-about-artificial-intelligence",
+          "time": "今日",
+          "tag": "资讯",
           "image": "https://picsum.photos/seed/brain2/400/250"
         },
         {
-          "title": "Microsoft 与 OpenAI 重写合作协议，为 Anthropic 和 Google 打开大门——The New Stack",
-          "summary": "2019年，Microsoft向OpenAI投资10亿美元（并由此成为其主要云合作伙伴），当时双方表示，两家公司将“专注于在Azure中构建一个计算平台，其……”",
-          "content": "",
-          "source": "Thenewstack",
-          "url": "https://thenewstack.io/openai-microsoft-partnership-restructured",
-          "time": "今日",
-          "tag": "OpenAI",
-          "image": "https://picsum.photos/seed/brain3/400/250"
-        },
-        {
-          "title": "AI 巨头联手！OpenAI、Anthropic、Google 与 Microsoft 达成 450 亿美元合作 | OpenTools",
-          "summary": "AI 巨头携手合作\n\n# AI 巨头强强联手！OpenAI、Anthropic、Google 和 Microsoft 达成 450 亿美元合作\n\nAI 行业巨头 OpenAI、Anthropic、Google 和 Microsoft 宣布了一项突破性的……",
+          "title": "AI 巨头结盟！OpenAI、Anthropic、Google 与 Microsoft 携手打造 450 亿美元合作项目 | OpenTools",
+          "summary": "# AI 巨头携手合作\n\n# AI 巨头结盟！OpenAI、Anthropic、Google 和 Microsoft 达成 450 亿美元合作\n\nAI 行业巨头 OpenAI、Anthropic、Google 和 Microsoft 宣布了一项开创性……",
           "content": "",
           "source": "Opentools",
           "url": "https://opentools.ai/news/ai-titans-join-forces-openai-anthropic-google-and-microsoft-in-dollar45-billion-partnership",
           "time": "今日",
           "tag": "OpenAI",
+          "image": "https://picsum.photos/seed/brain3/400/250"
+        },
+        {
+          "title": "Microsoft宣布与Anthropic、Google、OpenAI和xAI建立合作关系。",
+          "summary": "近日，Microsoft 扩大了战略合作布局。领先的人工智能公司 CDAO 宣布与 Microsoft、Anthropic、Google、OpenAI 和 xAI 展开合作。这些合作旨在提升……",
+          "content": "",
+          "source": "Ainvest",
+          "url": "https://www.ainvest.com/news/microsoft-announces-partnerships-anthropic-google-openai-xai-2507",
+          "time": "今日",
+          "tag": "OpenAI",
           "image": "https://picsum.photos/seed/brain4/400/250"
         },
         {
-          "title": "Microsoft持有OpenAI 27%的股份，Google投资Anthropic | George Draco就此话题发帖 | LinkedIn",
-          "summary": "人工智能领军企业 OpenAI 与科技巨头 Microsoft 宣布，双方已终止一项排他性协议。该协议此前使 Microsoft 成为 OpenAI AI 产品和模型的唯一独家供应方。这……",
+          "title": "Microsoft与OpenAI的ChatGPT对决Google与Anthropic的Claude | CRN",
+          "summary": "据多家报道，Google正斥资3亿美元，取得AI安全与研究专家机构Anthropic约10%的股份；与此同时，据报道，Microsoft正投资100亿美元于……",
           "content": "",
-          "source": "Linkedin",
-          "url": "https://www.linkedin.com/posts/drakoglougeorge_microsoft-owns-27-of-openai-chatgpt-activity-7455128383044263936-sKj3",
+          "source": "Crn",
+          "url": "https://www.crn.com/news/cloud/microsoft-and-openai-s-chatgpt-vs-google-and-anthropic-claude",
           "time": "今日",
           "tag": "OpenAI",
           "image": "https://picsum.photos/seed/brain5/400/250"
@@ -78,28 +78,28 @@
       "icon": "📊",
       "items": [
         {
-          "title": "2025年全球商业新闻：在增长、创新与不确定性中前行 - The Metadata Handbook",
-          "summary": "- 央行数字货币（CBDCs）：目前已有多个国家推出数字货币，正在改变支付系统和金融基础设施。\n- 金融科技创新（Fintech）带来颠覆性变革：传统银行正面临竞争……",
+          "title": "商业金融新闻：全球市场洞察——Manifde Droite",
+          "summary": "对于任何参与全球商业活动的人来说，财经世界动态都是必读内容。本次更新以全景式视角展现市场，提供从大宗商品价格波动到诸多其他议题的深入洞察……",
+          "content": "",
+          "source": "Manifdedroite",
+          "url": "https://manifdedroite.com/business-finance-news-insights-on-the-global-market.html",
+          "time": "今日",
+          "tag": "市场",
+          "image": "https://picsum.photos/seed/biz0/400/250"
+        },
+        {
+          "title": "《Global Business News》2025——The Metadata Handbook",
+          "summary": "- 中央银行数字货币（CBDCs）：目前已有多个国家推出数字货币，正在改变支付系统和金融基础设施。\n- Fintech 颠覆：传统银行正面临竞争……",
           "content": "",
           "source": "Themetadatahandbook",
           "url": "https://themetadatahandbook.com/global-business-news-2025-navigating-growth-innovation-and-uncertainty",
           "time": "今日",
           "tag": "资讯",
-          "image": "https://picsum.photos/seed/biz0/400/250"
-        },
-        {
-          "title": "全球股市重挫，因美联储暗示将加快加息 | 国际市场新闻 - Business Standard",
-          "summary": "在 Wall Street，基准指数 S&P 500 指数期货下跌0.3%，Dow Jones Industrial Average 指数期货下跌0.2%。\n\n周三，S&P 500 指数下跌1.9%，Dow Jones Industrial Average 指数下跌1.1%。Nas...",
-          "content": "",
-          "source": "Business-standard",
-          "url": "https://www.business-standard.com/article/international/global-stocks-tumble-after-federal-reserve-signals-faster-rate-hikes-122010601045_1.html",
-          "time": "今日",
-          "tag": "美联储",
           "image": "https://picsum.photos/seed/biz1/400/250"
         },
         {
-          "title": "全球金融市场透视：权力格局变化、风险与新赢家 | PPTX",
-          "summary": "• 数字金融和另类金融的作用日益增强  \n• 金融已不再受地域限制  \n谁正在获得更大的影响力？  \n• 新兴经济体正在塑造资本流动  \n• 主权财富基金不断扩张……",
+          "title": "全球金融市场揭秘：权力格局变化、风险与新兴赢家 | PPTX",
+          "summary": "• 数字金融和替代金融的作用日益突出  \n• 金融已不再受地理因素限制  \n\n谁正在获得更大的影响力？  \n• 新兴经济体正在塑造资本流动  \n• 主权财富基金规模持续扩大……",
           "content": "",
           "source": "Slideshare",
           "url": "https://www.slideshare.net/slideshow/global-finance-market-uncovered-power-shifts-risks-and-new-winners/285853797",
@@ -108,8 +108,8 @@
           "image": "https://picsum.photos/seed/biz2/400/250"
         },
         {
-          "title": "《华尔街日报》：您的商业新闻来源",
-          "summary": "……不可或缺的市场情报。接下来是 Business 版块，对企业战略、行业趋势以及新闻焦点人物进行深入剖析。您将第一时间掌握……的内幕消息。",
+          "title": "The Wall Street Journal：您的商业新闻来源",
+          "summary": "……关键市场情报。接下来是 Business 板块，对企业战略、行业趋势和新闻焦点人物进行深入解析。您将获得独家内幕……",
           "content": "",
           "source": "Dl",
           "url": "https://dl.iir.edu.ua/iir-news/the-wall-street-journal-your-source-for-business-news-1764801227",
@@ -118,8 +118,8 @@
           "image": "https://picsum.photos/seed/biz3/400/250"
         },
         {
-          "title": "《Wall Street Journal》：商业交易中的利益冲突日益令人担忧",
-          "summary": "过去五到七年，许多行业经历了大规模整合，各家公司都希望扩大收入来源、争夺越来越多的市场份额。问题在于，……",
+          "title": "《华尔街日报》凸显商业交易中的利益冲突问题日益受到关注",
+          "summary": "过去五到七年，许多行业经历了大规模整合，企业纷纷寻求扩大营收、获取更多业务。问题在于，……",
           "content": "",
           "source": "Linkedin",
           "url": "https://www.linkedin.com/pulse/wall-street-journal-highlights-rising-concerns-glenn-blumenfeld",
@@ -128,13 +128,13 @@
           "image": "https://picsum.photos/seed/biz4/400/250"
         },
         {
-          "title": "《The Wall Street Journal》凸显了我们在 Vesta 业务中每天都能看到的现象：从场景布置、家具租赁到定制家居用品销售，用心设计直接影响效率…… | Vesta",
-          "summary": "《The Wall Street Journal》凸显了我们在 Vesta 每天都能看到的现象：从舞台搭建、家具租赁到定制待售家具，用心设计直接影响着速度……",
+          "title": "《Wall Street Journal》头版揭示全球经济市场格局转变",
+          "summary": "《The Wall Street Journal》最新头版预告再次凸显了顶级财经新闻对全球市场情绪的巨大影响力。周一版重点关注批评……",
           "content": "",
-          "source": "Linkedin",
-          "url": "https://www.linkedin.com/posts/vestahome_the-the-wall-street-journal-highlights-what-activity-7407422178524180480-gRuT",
+          "source": "Streamlinefeed",
+          "url": "https://streamlinefeed.co.ke/news/wall-street-journal-front-page-exposes-global-economic-market-shifts",
           "time": "今日",
-          "tag": "资讯",
+          "tag": "市场",
           "image": "https://picsum.photos/seed/biz5/400/250"
         }
       ]
@@ -145,8 +145,8 @@
       "icon": "🚗",
       "items": [
         {
-          "title": "今日电动汽车新闻：最新电动汽车动态、趋势与行业发展 - bunnypuns.blog",
-          "summary": "- 多个国际市场的电动汽车需求增强\n- 汽油价格上涨促使消费者考虑购买电动汽车\n- 中国制造商带来的竞争日益加剧\n- 欧洲推出新的生产战略，旨在降低……",
+          "title": "今日电动汽车新闻：最新电动汽车动态、趋势及行业发展 - bunnypuns.blog",
+          "summary": "- 多个国际市场的电动汽车需求增强\n- 汽油价格上涨，推动消费者考虑购买电动汽车\n- 中国制造商带来的竞争日益加剧\n- 欧洲推出新的 af… 生产战略",
           "content": "",
           "source": "Bunnypuns",
           "url": "https://bunnypuns.blog/ev-news-today-latest-electric-vehicle-updates-trends-and-industry-developments",
@@ -155,8 +155,8 @@
           "image": "https://picsum.photos/seed/auto0/400/250"
         },
         {
-          "title": "今日汽车行业新闻：美国、欧洲、阿联酋、英国及印度",
-          "summary": "到2028年的充电桩。新的400 kW超快充桩正在安装中，可在约20分钟内将车辆充至80%。\n\n二手车市场增长：二手EV listings同比上升了41%……",
+          "title": "今日汽车行业新闻：美国、欧洲、UAE、英国及印度",
+          "summary": "到2028年充电桩数量。新一批400 kW ultrafast chargers 正在安装中，能够在约20分钟内将车辆充至80%。二手车市场增长：二手EV挂牌量同比增长41%……",
           "content": "",
           "source": "Yatrierickshaw",
           "url": "https://yatrierickshaw.com/automotive-news",
@@ -165,8 +165,8 @@
           "image": "https://picsum.photos/seed/auto1/400/250"
         },
         {
-          "title": "EV News Brief 播客 — 第1季第9集 — 电动车销量激增至1850万 | Tesla、Rivian 齐涨 | Ford F-150 局势反转｜由 The Electro Revolution 旗下 EV News Brief 为你带来——主持人 Eric 和 Samantha、Owen 和 Alexa",
-          "summary": "在今天的节目中，我们将解读全球最重要的电动汽车（EV）动态，首先从 Tesla 说起。最新数据证实，美国电动汽车销量大幅下滑。我们将探讨价格低廉……",
+          "title": "《EV News Brief》播客——第1季第9集——电动汽车销量激增至1850万辆｜Tesla、Rivian大幅增长｜Ford F-150反转｜由 The Electro Revolution 出品的《EV News Brief》，主持人：Eric、Samantha、Owen 和 Alexa",
+          "summary": "在本期节目中，我们将梳理全球电动汽车领域最重要的进展，首先从 Tesla 说起。最新数据证实，美国电动汽车销量大幅下滑。我们将探讨价格低廉……",
           "content": "",
           "source": "Creators",
           "url": "https://creators.spotify.com/pod/profile/the-er-ev-news-brief/episodes/EV-News-Brief-Podcast--Ep9--EV-Sales-Surge-to-18-5M--Tesla--Rivian-Rally--Ford-F-150-Reversal-e3cl2v7",
@@ -176,7 +176,7 @@
         },
         {
           "title": "Tesla 自动驾驶汽车：最新动态与新闻",
-          "summary": "完全自动驾驶（Full Self-Driving，FSD）功能是一套更先进的功能，包括 Navigate on Autopilot、自动变道、Autopark、召唤（Summon）以及交通灯和停车标志识别控制。FSD 目前仍处于测试阶段……",
+          "summary": "Full Self-Driving 是一套更先进的功能，包括 Navigate on Autopilot、Auto Lane Change、Autopark、Summon，以及 Traffic Light and Stop Sign Control。FSD 目前仍处于测试阶段……",
           "content": "",
           "source": "Prototype",
           "url": "https://prototype.jacksonholetraveler.com/core-signal/tesla-autonomous-cars-latest-updates-and-news-1767647583",
@@ -185,8 +185,8 @@
           "image": "https://picsum.photos/seed/auto3/400/250"
         },
         {
-          "title": "Tesla FSD v14.2.2 更新显示自动驾驶取得进展，分析师指出 | Roic News",
-          "summary": "- Tesla 最新的 FSD Supervised 更新提升了真实道路驾驶表现和系统可靠性，初步反馈称其运行更加流畅。\n- 这一更新有望提升 FSD 订阅收入……",
+          "title": "特斯拉 FSD v14.2.2 更新显示迈向自动驾驶的进展，分析师指出 | Roic News",
+          "summary": "- Tesla 最新的 FSD Supervised 更新提升了车辆在真实道路上的驾驶表现和系统可靠性，初步反馈称赞其驾驶更加平顺。\n-此次发布可能提升 FSD 订阅收入……",
           "content": "",
           "source": "Roic",
           "url": "https://www.roic.ai/news/teslas-fsd-v1422-update-shows-progress-toward-autonomous-driving-analysts-note-12-29-2025",
@@ -196,7 +196,7 @@
         },
         {
           "title": "Tesla FSD Hardware 5.0 开发引发自动驾驶革命 – TESMAG",
-          "summary": "最新 FSD 软件更新在物体检测、路径规划和自适应巡航控制方面带来了显著改进。城市和高速公路环境中的实地测试表明，驾驶过程更加平顺……",
+          "summary": "最新 FSD 软件更新在物体检测、路径规划和自适应巡航控制方面带来了显著改进。在城市和高速公路环境中的实地测试表明，驾驶过程更加平顺……",
           "content": "",
           "source": "Teslaacessories",
           "url": "https://www.teslaacessories.com/blogs/news/tesla-fsd-hardware-5.0-development-sparks-autonomous-driving-revolution",
@@ -212,28 +212,28 @@
       "icon": "💻",
       "items": [
         {
-          "title": "最新半导体新闻与趋势",
-          "summary": "纳米技术彻底改变了芯片设计，使更小、更高效的半导体成为可能。研究人员利用数字孪生技术在量产前对新处理器进行测试，si……",
+          "title": "半导体行业新闻",
+          "summary": "## 半导体行业的未来趋势\n\n### 半导体行业的新兴技术\n\n1. AI 芯片：增强机器学习和数据处理能力。\n2. 量子 Co...",
           "content": "",
-          "source": "Jusdaglobal",
-          "url": "https://www.jusdaglobal.com/en/article/latest-semiconductor-news-and-trends-updates-2023",
+          "source": "Meegle",
+          "url": "https://www.meegle.com/en_us/topics/semiconductor/semiconductor-industry-news",
           "time": "今日",
           "tag": "资讯",
           "image": "https://picsum.photos/seed/chip0/400/250"
         },
         {
-          "title": "半导体行业新闻",
-          "summary": "## 半导体行业的未来趋势\n\n### 半导体行业的新兴技术\n\n1. AI 芯片：增强机器学习和数据处理能力。\n2. Quantum Co...",
+          "title": "Fexingo 半导体新闻：芯片、晶圆代工厂与全球半导体行业——Fexingo",
+          "summary": "半导体行业正经历一场根本性转变：从单片裸片转向小芯片架构。这一转变既受到摩尔定律物理极限的推动，也由人工智能需求激增所驱动……",
           "content": "",
-          "source": "Meegle",
-          "url": "https://www.meegle.com/en_us/topics/semiconductor/semiconductor-industry-news",
+          "source": "Fexingo",
+          "url": "https://www.fexingo.com/technology/semiconductor-news",
           "time": "今日",
           "tag": "资讯",
           "image": "https://picsum.photos/seed/chip1/400/250"
         },
         {
           "title": "半导体详解",
-          "summary": "- 技术趋势：在技术领域，2024—2025年这一时期继续突破芯片性能的极限。芯片制造商正转向超小型晶体管尺寸（最新工艺……",
+          "summary": "- 技术趋势：在技术领域，2024—2025年这一时期继续突破芯片性能极限。芯片制造商正转向超小型晶体管几何结构（最新的 processo...",
           "content": "",
           "source": "Economyinsights",
           "url": "https://www.economyinsights.com/p/semiconductors-explained",
@@ -243,7 +243,7 @@
         },
         {
           "title": "Blackwell（NVIDIA AI 芯片架构）_百度百科",
-          "summary": "2024年夏季，由于设计缺陷，该架构的量产被推迟。2024年11月，Jensen Huang 表示，Blackwell 芯片的设计缺陷问题已经得到解决……",
+          "summary": "2024年夏季，由于设计缺陷，该架构的量产工作被推迟。2024年11月，Jensen Huang 表示，Blackwell 芯片的设计缺陷问题已经得到解决……",
           "content": "",
           "source": "Baike",
           "url": "https://baike.baidu.com/en/item/Blackwell/5447268",
@@ -252,21 +252,21 @@
           "image": "https://picsum.photos/seed/chip3/400/250"
         },
         {
-          "title": "Nvidia 在 GTC 2024 上发布下一代 Blackwell AI 芯片",
-          "summary": "与此前的 Hopper GPU 一样，Blackwell GPU 将作为独立 GPU 提供；也可以将两块 Blackwell GPU 组合，并与 Nvidia 的 Grace 中央处理器搭配，构建出其所称的……",
+          "title": "Nvidia 在 GTC 2024 大会上首次展示下一代 Blackwell AI 芯片",
+          "summary": "与上一代 Hopper GPU 一样，Blackwell GPU 将以独立显卡的形式提供，也可以将两块 Blackwell GPU 与 Nvidia 的 Grace 中央处理器组合搭配，打造出它所称的……",
           "content": "",
           "source": "Finance",
-          "url": "https://finance.yahoo.com/news/nvidia-debuts-next-generation-blackwell-ai-chip-at-gtc-2024-205825161.html",
+          "url": "https://finance.yahoo.com/news/nvidia-debuts-next-generation-blackwell-ai-chip-at-gtc-2024-205825161.html?fr=sycsrp_catchall",
           "time": "今日",
           "tag": "NVIDIA",
           "image": "https://picsum.photos/seed/chip4/400/250"
         },
         {
-          "title": "Nvidia 在 GTC 2024 上发布下一代 Blackwell AI 芯片",
-          "summary": "与其前代 Hopper GPU 一样，Blackwell GPU 将以独立 GPU 的形式提供，也可以将两块 Blackwell GPU 组合起来，并搭配 Nvidia 的 Grace 中央处理器，打造出 Nvidia 所称的……",
+          "title": "Nvidia 在 GTC 2024 上推出新一代 Blackwell AI 芯片",
+          "summary": "与以往的Hopper GPU一样，Blackwell GPU既可作为独立GPU使用，也可将两块Blackwell GPU组合起来，并与Nvidia的Grace中央处理器搭配，从而打造出Nvidia所称的……",
           "content": "",
           "source": "Finance",
-          "url": "https://finance.yahoo.com/news/nvidia-debuts-next-generation-blackwell-ai-chip-at-gtc-2024-205825161.html?fr=sycsrp_catchall",
+          "url": "https://finance.yahoo.com/news/nvidia-debuts-next-generation-blackwell-ai-chip-at-gtc-2024-205825161.html",
           "time": "今日",
           "tag": "NVIDIA",
           "image": "https://picsum.photos/seed/chip5/400/250"
@@ -279,28 +279,28 @@
       "icon": "🧬",
       "items": [
         {
-          "title": "Lonza宣布扩大早期阶段生物制药药物开发业务 - Bioanalysis Zone",
-          "summary": "生物制药药物开发新闻\n\nLonza (Basel, Switzerland) 宣布推出四项新服务，以拓展其早期阶段生物制药药物开发业务。新服务包括 p...",
+          "title": "The BioPharm Brief：监管动态、罕见病创新与精准药物研发趋势 | BioPharm International",
+          "summary": "今日的 BioPharm Brief 聚焦影响生物制药行业格局的关键监管、临床及治疗开发进展。BioPharm International 最近的报道反映了不断演变的临床……",
           "content": "",
-          "source": "Bioanalysis-zone",
-          "url": "https://www.bioanalysis-zone.com/lonza-announce-expansion-early-phase-biopharmaceutical-drug-development",
+          "source": "Biopharminternational",
+          "url": "https://www.biopharminternational.com/view/the-biopharm-brief-regulatory-shifts-rare-disease-innovation-and-precision-drug-development-trends",
           "time": "今日",
           "tag": "药物",
           "image": "https://picsum.photos/seed/bio0/400/250"
         },
         {
-          "title": "BioPharm Brief：监管格局变化、罕见病创新与精准药物开发趋势 | BioPharm International",
-          "summary": "今日的 BioPharm Brief 重点介绍了影响生物制药行业格局的监管、临床及治疗领域最新进展。BioPharm International 近期报道反映了不断演变的临床……",
+          "title": "新报告凸显药物研发格局的变化——Biotech",
+          "summary": "一份新报告凸显了药物研发格局的变化：新兴及初创生物制药公司正日益主导后期临床试验活动。\n\n历史上，大型……",
           "content": "",
-          "source": "Biopharminternational",
-          "url": "https://www.biopharminternational.com/view/the-biopharm-brief-regulatory-shifts-rare-disease-innovation-and-precision-drug-development-trends",
+          "source": "Biotechdispatch",
+          "url": "https://biotechdispatch.com.au/news/new-report-highlights-the-changing-face-of-drug-development",
           "time": "今日",
           "tag": "药物",
           "image": "https://picsum.photos/seed/bio1/400/250"
         },
         {
           "title": "生物制药药物开发 - 新闻 ⇒ bionity.com",
-          "summary": "将癌症药物的研发周期从3年缩短至12个月，并大幅降低研发成本\n\n2025年3月24日——德瑞生物技术初创公司 BioCopy 已获得……",
+          "summary": "将癌症药物的研发周期从3年缩短至12个月，并大幅降低研发成本\n\n2025年3月24日——德瑞生物技术初创公司 BioCopy 已获得 n……",
           "content": "",
           "source": "Bionity",
           "url": "https://www.bionity.com/en/news/biopharmaceutical-drug-development/order_t",
@@ -309,8 +309,8 @@
           "image": "https://picsum.photos/seed/bio2/400/250"
         },
         {
-          "title": "胰高血糖素样肽（GLP）-1激动剂减重药物市场报告2026：主要企业Novo Nordisk A/S、Eli Lilly and Company和Pfizer——全球市场预测至2030年及2035年",
-          "summary": "胰高血糖素样肽（GLP）-1受体激动剂减重药物市场正处于强劲增长轨道，预计将从2025年的155亿美元增长至2026年的180.2亿美元，复合年增长率（CAGR）达16.3%。这……",
+          "title": "2026年胰高血糖素样肽（GLP）-1激动剂减重药物市场报告，涵盖主要企业Novo Nordisk A/S、Eli Lilly and Company和Pfizer——全球市场预测至2030年及2035年",
+          "summary": "胰高血糖素样肽（GLP）-1受体激动剂减重药市场正处于强劲增长阶段，预计将从2025年的155亿美元增至2026年的180.2亿美元，复合年增长率达16.3%。这……",
           "content": "",
           "source": "Finance",
           "url": "https://finance.yahoo.com/sectors/healthcare/articles/glucagon-peptide-glp-1-agonists-150700498.html",
@@ -319,8 +319,8 @@
           "image": "https://picsum.photos/seed/bio3/400/250"
         },
         {
-          "title": "GLP-1竞争：全球减重药市场下一个十亿美元级目标",
-          "summary": "2025年上半年，semaglutide继续领跑，销售额达166.32亿美元，稳居全球最畅销药物榜首。Eli Lilly的tirzepatide紧随其后……",
+          "title": "GLP-1 竞争：全球减重药市场下一个价值十亿美元的市场目标",
+          "summary": "2025年上半年，semaglutide继续领跑，销售额达166.32亿美元，稳稳占据全球最畅销药物的榜首。Eli Lilly的tirzepatide紧随其后，但……",
           "content": "",
           "source": "Linkedin",
           "url": "https://www.linkedin.com/pulse/glp-1-competition-next-billion-dollar-target-global-weight-loss-0tnqc",
@@ -329,8 +329,8 @@
           "image": "https://picsum.photos/seed/bio4/400/250"
         },
         {
-          "title": "2034年口服GLP-1减重药物市场研究报告",
-          "summary": "2025年，全球口服GLP-1减重药市场规模达220亿美元。这一增长主要得益于semaglutide口服制剂于2025年1月获得欧洲肥胖症适应症批准，推动相关产品快速实现商业化扩张，……",
+          "title": "口服 GLP-1 减重药物市场研究报告 2034",
+          "summary": "全球口服 GLP-1 减重药物市场2025年的估值为220亿美元。这反映出市场在口服 semaglutide 于2025年1月获得欧洲肥胖症适应症批准后迅速实现商业化扩张，……",
           "content": "",
           "source": "Marketintelo",
           "url": "https://marketintelo.com/report/oral-glp-1-weight-loss-drug-market",
@@ -347,7 +347,7 @@
       "items": [
         {
           "title": "手机新闻 | 最新智能手机新闻 - NewsNow",
-          "summary": "人工智能的融合 represents 智能手机功能的变革性转变，其中设备端 AI 处理能够带来增强摄影、实时翻译、个性化体验……",
+          "summary": "人工智能的融合 represents? Need Chinese.\n\n人工智能的集成为智能手机功能带来变革性转变，设备端 AI 处理可实现增强摄影、实时翻译、个性化……</mm:think>人工智能的融合为智能手机功能带来了变革性转变，设备端 AI 处理可实现增强摄影、实时翻译、个性化……",
           "content": "",
           "source": "Newsnow",
           "url": "https://www.newsnow.co.uk/h/Technology/Mobile+Phones",
@@ -356,8 +356,8 @@
           "image": "https://picsum.photos/seed/phone0/400/250"
         },
         {
-          "title": "📱 2026年7月手机新闻速览｜Android 17 更新｜新机发布｜AI 智能手机",
-          "summary": "现在还加入了 AI 驱动的摄影、实时翻译、语音助手、文档摘要和高级搜索功能。智能手机公司正在大力投资 AI，以改善日常使用体验……",
+          "title": "📱 2026年7月手机新闻更新｜Android 17 更新｜新机发布｜AI 智能手机",
+          "summary": "如今还加入了 AI 驱动的摄影、实时翻译、语音助手、文档摘要和高级搜索功能。智能手机公司正在大力投资 AI，以改善日常 u……",
           "content": "",
           "source": "Youtube",
           "url": "https://www.youtube.com/watch?v=HtXkKhFXT7Y",
@@ -366,8 +366,8 @@
           "image": "https://picsum.photos/seed/phone1/400/250"
         },
         {
-          "title": "手机新闻 | 最新智能手机新闻 - NewsNow » 热门阅读",
-          "summary": "人工智能的融合应用 represents? No, only Chinese. \"人工智能的整合带来了智能手机功能的变革，设备端 AI 处理可实现增强摄影、实时翻译、个性化……\"</mm:think>人工智能的融合应用带来了智能手机功能的变革，设备端 AI 处理可实现增强摄影、实时翻译、个性化……",
+          "title": "手机新闻 | 最新智能手机新闻 - NewsNow » 阅读最多",
+          "summary": "人工智能的融合 represents? Let's formulate: \"人工智能的整合 represents...\" Avoid English. \"人工智能的融入 represents\" no.\n\n人工智能的融合标志着智能手机能力的变革性转变，端侧 AI 处理实现了增强摄影、实时翻译、个性化体验……\n\nNeed exact. \"represents\" = 标志着. \"personalised",
           "content": "",
           "source": "Newsnow",
           "url": "https://www.newsnow.co.uk/h/Technology/Mobile+Phones?type=ts",
@@ -376,8 +376,8 @@
           "image": "https://picsum.photos/seed/phone2/400/250"
         },
         {
-          "title": "Apple iPhone 17与iPhone 18的传闻、爆料及更多内容",
-          "summary": "- 处理器：A19 芯片，采用 3nm 工艺\n- 显示屏：120Hz 刷新率，配有 Dynamic Island\n- 摄像头：单后置摄像头系统\n- 设计：超薄机身，灵感源自 MacBook Air 的美学风格\n\ni...",
+          "title": "Apple iPhone 17 与 iPhone 18：传闻、爆料及更多资讯",
+          "summary": "- 处理器：A19 芯片，采用 3nm 工艺\n- 显示屏：120Hz 刷新率，配备灵动岛（Dynamic Island）\n- 摄像头：后置单摄系统\n- 设计：超薄机身，灵感源自 MacBook Air 的美学风格\n\n这款 i……",
           "content": "",
           "source": "Applescoop",
           "url": "https://applescoop.org/story/apple-iphone-17-and-iphone-18-and-foldable-iphone-rumors-leaks-features-design-and-more",
@@ -386,21 +386,21 @@
           "image": "https://picsum.photos/seed/phone3/400/250"
         },
         {
-          "title": "Apple iPhone 17 系列：最新传闻与爆料（2025 年）",
-          "summary": "iPhone 17 和 iPhone 17 Air 将搭载配备 8GB 内存的 A19 芯片，而 iPhone 17 Pro 和 Pro Max 将搭载配备 12GB 内存的 A19 Pro 芯片。\n\niPhone 17 Air 将是首款搭载 Ap…… 的机型。",
+          "title": "iPhone 18 爆料：Apple 令人震惊的设计计划曝光！",
+          "summary": "关于标准版 iPhone 18 的设计，传闻已分成两派：一派认为它将沿用 Pro 机型更小的 Dynamic Island，另一派则认为其正面设计与 iPhone 17 几乎没有区别。在 t……",
           "content": "",
-          "source": "Ts2",
-          "url": "https://ts2.tech/en/apple-iphone-17-lineup-latest-rumors-leaks-2025",
+          "source": "Youtube",
+          "url": "https://www.youtube.com/watch?v=q6o75gvZtB4",
           "time": "今日",
           "tag": "iPhone",
           "image": "https://picsum.photos/seed/phone4/400/250"
         },
         {
-          "title": "iPhone 17 泄露与传闻：设计、功能 #1087",
-          "summary": "与 iPhone 16 相比，iPhone 17 的爆料显示，其屏幕更明亮、芯片更快、摄像头更出色。对比 Galaxy S25，Apple 的生态系统更受注重隐私用户的青睐。在教育领域，AI 记笔记等功能的潜力……",
+          "title": "iPhone 18 爆料、传闻与设计预测 | Starlink Qatar",
+          "summary": "- 发布时间：2027年春季，部分报道提到可能在3月或4月推出。\n- 设计：整体外观与iPhone 17非常相似，除非Apple改用Air风格的机身。\n- 性能：搭载A20芯片，搭配据报道……",
           "content": "",
-          "source": "Academicjobs",
-          "url": "https://www.academicjobs.com/higher-education-news/iphone-17-leaks-rumors-swirl-around-design-and-features-1087",
+          "source": "Starlink",
+          "url": "https://www.starlink.qa/ar/blogs/media/iphone-18-leaks-rumors-amp-design-predictions-everything-we-know-so-far",
           "time": "今日",
           "tag": "iPhone",
           "image": "https://picsum.photos/seed/phone5/400/250"
@@ -413,18 +413,18 @@
       "icon": "🎮",
       "items": [
         {
-          "title": "GTA VI和Zelda证明：2026年是AAA工作室之年",
-          "summary": "通常年份，这并不会让人感到意外；玩家早已习惯大型工作室投入巨额预算，每年推出重磅游戏。然而，这一情况与2025年截然不同。2025年是……",
+          "title": "AAA级大作：游戏界的票房巨制",
+          "summary": "随着技术的不断演进，AAA 的定义正在发生变化。云游戏、Xbox Game Pass 等订阅服务以及跨平台开发正在重塑 AAA 游戏的交付方式。即使是独立……",
           "content": "",
-          "source": "Cbr",
-          "url": "https://www.cbr.com/gta-6-zelda-ocarina-of-time-2026-aaa-games",
+          "source": "Geniuscrate",
+          "url": "https://www.geniuscrate.com/aaa-titles-the-blockbusters-of-the-gaming-world",
           "time": "今日",
           "tag": "资讯",
           "image": "https://picsum.photos/seed/game0/400/250"
         },
         {
-          "title": "Lionsgate进军AAA游戏领域，重点聚焦John Wick和Saw——《行业新闻》— Uncrowned Gaming",
-          "summary": "### Lionsgate 宣布进军 3A 游戏市场\n\nLionsgate 正准备扩大其在电子游戏行业的布局，计划基于其主要电影系列开发 3A 级游戏作品。在……期间",
+          "title": "Lionsgate进军AAA级游戏领域，优先开发John Wick和Saw——行业新闻——Uncrowned Gaming",
+          "summary": "### Lionsgate 谋划进军 AAA 级游戏领域\n\nLionsgate 正准备扩大其在电子游戏行业的影响力，计划基于其主要电影系列开发 AAA 级游戏。在……期间",
           "content": "",
           "source": "Uncrownedgaming",
           "url": "https://www.uncrownedgaming.com/news/gaming-news/lionsgate-expands-into-aaa-gaming-prioritizes-john-wick-and-saw-r747",
@@ -433,8 +433,8 @@
           "image": "https://picsum.photos/seed/game1/400/250"
         },
         {
-          "title": "升级：印度玩家凭借本土开发的“AAA”级游戏争夺胜利 | 新闻 - Business Standard",
-          "summary": "广受欢迎的 AAA 游戏包括 Minecraft、Grand Theft Auto V、Call of Duty 和 Fortnite 等。\n\n“我们相信，这款游戏（UGW）的推出不仅会引入一款大逃杀类游……”",
+          "title": "进阶：印度玩家凭借本土“AAA”级游戏一决胜负 | 新闻 - Business Standard",
+          "summary": "热门 3A 游戏包括 Minecraft、Grand Theft Auto V、Call of Duty 和 Fortnite 等。\n\n“我们相信，这款游戏（UGW）的推出不仅会引入大逃杀……",
           "content": "",
           "source": "Business-standard",
           "url": "https://www.business-standard.com/industry/news/india-s-game-developers-play-to-win-with-home-grown-aaa-titles-124022000830_1.html",
@@ -443,8 +443,8 @@
           "image": "https://picsum.photos/seed/game2/400/250"
         },
         {
-          "title": "Sony、Xbox 和 Nintendo 最新动态及 9 月游戏发行：固件更新与即将推出的新作——The Realist Juggernaut",
-          "summary": "- 固件更新：\n  - Xbox 系统更新：最新固件（OS 版本 XB_FLT_2310ZN）修复了 Xbox Wireless Controller 的若干问题，并改进了键盘按键映射等功能……",
+          "title": "Sony、Xbox和Nintendo最新动态及9月游戏发行：固件更新与即将推出的新作有哪些新消息——The Realist Juggernaut",
+          "summary": "- 固件更新：\n\n  - Xbox 系统更新：最新固件（操作系统版本 XB_FLT_2310ZN）修复了 Xbox Wireless Controllers 的相关问题，其中包括键盘按键映射的优化，以及重新……",
           "content": "",
           "source": "Therealistjuggernaut",
           "url": "https://therealistjuggernaut.com/2024/08/29/latest-updates-and-september-game-releases-for-sony-xbox-and-nintendo-whats-new-in-firmware-and-upcoming-titles",
@@ -453,8 +453,8 @@
           "image": "https://picsum.photos/seed/game3/400/250"
         },
         {
-          "title": "产品报告：Sony PlayStation、Xbox 和 Nintendo（截至 2024 年 8 月 20 日）——The Realist Juggernaut",
-          "summary": "- 性能改进：此次更新旨在缩短加载时间，并提升兼容旧款游戏的帧率。\n- Xbox Series X/S 固件更新：\n  - 控制器更新：固件更新……",
+          "title": "产品报告：Sony PlayStation、Xbox 和 Nintendo（截至2024年8月20日）——The Realist Juggernaut",
+          "summary": "- 性能改进：此次更新旨在缩短加载时间，并提升向后兼容游戏的帧率。\n- Xbox Series X/S 固件更新：\n  - 手柄更新：固件更新……",
           "content": "",
           "source": "Therealistjuggernaut",
           "url": "https://therealistjuggernaut.com/2024/08/20/product-report-sony-playstation-xbox-and-nintendo-as-of-august-20-2024",
@@ -463,13 +463,13 @@
           "image": "https://picsum.photos/seed/game4/400/250"
         },
         {
-          "title": "WWG 在 Facebook 上发布：“Xbox Series X 和 Xbox Series S 的新更新为这两款主机带来了一系列新功能。……”",
-          "summary": "Xbox Series X 和 Xbox Series S 的一项新更新为这两款主机带来了一系列新功能。尽管 Nintendo 很少更新 Nintendo Switch 和 Nintendo Switch 2，而且 PlayStation 的更新……",
+          "title": "Xbox与Nintendo、Sony更新安全游戏承诺 - Insider Gaming",
+          "summary": "Xbox 更新了其“共同承诺打造更安全的游戏环境”计划，该计划是与 Nintendo 和 Sony Interactive Entertainment 合作开展的。\n\nXbox 最初于 2020 年宣布了这一合作，并非……",
           "content": "",
-          "source": "Facebook",
-          "url": "https://www.facebook.com/WWGonComicBook/posts/a-new-xbox-series-x-and-xbox-series-s-update-has-brought-a-handful-of-new-featur/1116926244170854",
+          "source": "Insider-gaming",
+          "url": "https://insider-gaming.com/xbox-updates-safer-gaming-commitment-with-nintendo-and-sony",
           "time": "今日",
-          "tag": "资讯",
+          "tag": "任天堂",
           "image": "https://picsum.photos/seed/game5/400/250"
         }
       ]
@@ -480,8 +480,8 @@
       "icon": "🌿",
       "items": [
         {
-          "title": "解锁可再生能源的未来：太阳能与风能的变革力量——最新新闻",
-          "summary": "据 BloombergNEF 预计，到2030年，全球太阳能装机容量将增长一倍以上，达到超过1,500吉瓦——足以为超过5亿家庭供电。风电紧随其后，海上……",
+          "title": "开启可再生能源的未来：太阳能与风能的变革力量——最新新闻",
+          "summary": "据BloombergNEF，到2030年，全球太阳能装机容量预计将增至两倍以上，超过1,500吉瓦——足以为超过5亿家庭供电。风能紧随其后，海上...",
           "content": "",
           "source": "Providersearch",
           "url": "https://providersearch.com/unlocking-renewable-energys-future-the-transformational-power-of-solar-and-wind-power",
@@ -490,8 +490,8 @@
           "image": "https://picsum.photos/seed/green0/400/250"
         },
         {
-          "title": "#太阳能 #风能 #能源 #美国 #可再生能源 | Centre for Clean Energy Skills",
-          "summary": "美国太阳能发电首次在全国电网中超过风电\n\n美国太阳能发电量首次超过风电，这一变化得益于新增的公用事业规模太阳能装机以及项目成本下降。这一转变正在改变电网规划……",
+          "title": "#solar #wind #energy #us #renewables | Centre for Clean Energy Skills",
+          "summary": "美国太阳能发电量首次在全国电网超过风电\n\n受新增公用事业规模装机和项目成本下降推动，美国太阳能发电量首次超过风电。这一转变将改变电网规划……",
           "content": "",
           "source": "Linkedin",
           "url": "https://www.linkedin.com/posts/centre-for-clean-energy-skills_solar-wind-energy-activity-7494453171851976704-AfO_",
@@ -500,8 +500,8 @@
           "image": "https://picsum.photos/seed/green1/400/250"
         },
         {
-          "title": "风能与太阳能搭配，打造更廉价、全天候的可再生能源——Inside Climate News",
-          "summary": "Invenergy正从一个175兆瓦的风电场开始建设。在该风电场内，公司计划建设一座150兆瓦的太阳能电站。两者合计预计可生产足以供应约75,000户家庭用电的电力。\n\n这笔中标……",
+          "title": "风光互补，实现更廉价、全天候的可再生能源——Inside Climate News",
+          "summary": "Invenergy将从一座175兆瓦的风电场开始。该风电场内，公司计划建设一座150兆瓦的光伏电站。两者合计预计可生产足以供应约75,000户家庭用电的电力。\n\n胜利……",
           "content": "",
           "source": "Insideclimatenews",
           "url": "https://insideclimatenews.org/news/04102018/wind-solar-24-hour-renewable-energy-reliability-lower-cost-power-plant",
@@ -510,31 +510,31 @@
           "image": "https://picsum.photos/seed/green2/400/250"
         },
         {
-          "title": "绿氢 vs. 电池储能——一场无人预见的5000亿美元大战",
-          "summary": "[1:48] 效率。绿氢擅长季节性储能，可为数月持续供能，而电池则非常适合每日循环和电网平衡。\n\n[1:58] 电池储能已具备成本竞争力……",
-          "content": "",
-          "source": "Youtube",
-          "url": "https://www.youtube.com/watch?v=irxDojf5D6k",
-          "time": "今日",
-          "tag": "氢能",
-          "image": "https://picsum.photos/seed/green3/400/250"
-        },
-        {
-          "title": "太阳能+氢能：绿色氢能如何改变能源储存——Damien Frearson",
-          "summary": "传统电池非常适合短期储能，但用于季节性或大规模储能时，成本高昂且不切实际。氢能填补了这一空白。\n\n氢能可以储存能源，以……",
+          "title": "太阳能 + 氢能：绿色氢能如何改变储能格局 — Damien Frearson",
+          "summary": "传统电池非常适合短期储能，但用于季节性或大规模储能时成本高昂且不切实际。氢能填补了这一空白。\n\n氢能可储存能源数周……",
           "content": "",
           "source": "Damienfrearson",
           "url": "https://www.damienfrearson.com/blog/solar-hydrogen-how-green-hydrogen-is-transforming-renewable-energy-storage",
           "time": "今日",
           "tag": "光伏",
+          "image": "https://picsum.photos/seed/green3/400/250"
+        },
+        {
+          "title": "电池储能系统在绿色氢能计划中的作用",
+          "summary": "那么，电池储能系统在与绿色氢能相关的应用中是如何运作的？电池储能系统本质上是以化学形式储存电能，之后再将其转换回电能……",
+          "content": "",
+          "source": "Waareertl",
+          "url": "https://waareertl.com/blog/the-role-of-battery-energy-storage-in-green-hydrogen-projects",
+          "time": "今日",
+          "tag": "氢能",
           "image": "https://picsum.photos/seed/green4/400/250"
         },
         {
-          "title": "绿色氢能储能：工作原理、成本、效率与未来（2）",
-          "summary": "| 特征 | 电池 | 绿色氢能 |\n|---|---|---|\n| 典型往返效率 | 约80%–90% | 约30%–40% |\n| 响应速度 | 非常快 | 较快，具体取决于系统 |\n| 短时储能 | 非常适用 | …… |",
+          "title": "能效对决——绿色氢能与电池储能",
+          "summary": "在重量至关重要的应用场景中，按体积计算能量密度更高的电池更适合电动汽车和消费电子产品等紧凑型储能解决方案。三、可扩展性……",
           "content": "",
-          "source": "Blurase",
-          "url": "https://blurase.com/green-hydrogen-energy-storage-2026",
+          "source": "Youtube",
+          "url": "https://www.youtube.com/watch?v=o9v5A1CrK2E",
           "time": "今日",
           "tag": "氢能",
           "image": "https://picsum.photos/seed/green5/400/250"
@@ -542,7 +542,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-05T02:44:35.807Z",
+  "generatedAt": "2026-12-06T02:01:00.143Z",
   "version": "3.0.0",
   "source": "tavily"
 }
